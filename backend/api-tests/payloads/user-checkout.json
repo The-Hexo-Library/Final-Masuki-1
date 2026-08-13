@@ -1,0 +1,6 @@
+{
+  "discountCode": null,
+  "currency": "USD",
+  "gateway": "razorpay",
+  "paymentMethod": "card"
+}
